@@ -13,3 +13,13 @@ _Record the changes made to the files to a local repository. For easy reference,
 
 ```git status```
 _This command returns the current state of the repository. "git status" will return the current working branch. If a file is in the staging area, but not committed, it shows with git status. Or, if there are no changes it’ll return nothing to commit, working directory clean._
+
+```git branch```
+
+_To determine what branch the local repository is on, add a new branch, or delete a branch._
+
+Create a new branch `git branch <branch_name>`
+
+List all remote or local branches `git branch -a`
+
+Delete a branch `git branch -d <branch_name>`

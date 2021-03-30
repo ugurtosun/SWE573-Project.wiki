@@ -1,4 +1,6 @@
 ## Git Study Notes
+
+As a version control system, Git provides and enable several sophisticated software version management properties. Even when we are developing a project indivually VCS has important functionality for management to software, when we work with a team the using VCS is being inevitable. In the scope of this research, I review my VCS knowledge and learn several missing points. I prepared a commonly used command list as a cheatsheet 
  
 ### Useful Command List
 
@@ -29,11 +31,11 @@ _To start working in a different branch, use git checkout to switch branches._
 
 Also, ı had opportunity to review my already having Git functions such as;
 
-* git push
-* git pull
-* git merge
-* git remote
-* git clone
-* git fetch
+* `git push`
+* `git pull`
+* `git merge`
+* `git remote`
+* `git clone`
+* `git fetch`
 
 

@@ -52,10 +52,12 @@ The result is;
 
 Also, Wikidata supports a query service (SPARQL) like a relational database server. This query shown in below is a simple example of SPARQL for gettin number of humans in Wikidata.
 
-`SELECT (COUNT(*) AS ?count)`
-`WHERE {`
-  `?item wdt:P31 wd:Q5 .`
-`}`
+```
+SELECT (COUNT(*) AS ?count)
+WHERE {
+  ?item wdt:P31 wd:Q5 .
+}
+```
 
 
   

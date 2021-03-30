@@ -23,3 +23,17 @@ Create a new branch `git branch <branch_name>`
 List all remote or local branches `git branch -a`
 
 Delete a branch `git branch -d <branch_name>`
+
+```git checkout <branch_name>```
+_To start working in a different branch, use git checkout to switch branches._
+
+Also, ı had opportunity to review my already having Git functions such as;
+
+* git push
+* git pull
+* git merge
+* git remote
+* git clone
+* git fetch
+
+

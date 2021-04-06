@@ -20,14 +20,14 @@ The Entrez E-utilities provide the public APIs to access all Entrez databases in
 * User shall view the keywords of the document retrieved from PubMed according to search criteria.
 * The application should perform filtering activity for multi word tag searchs. (left amygdala example)
 * The application should fetch title, abstract, authors and keywords of articles with using Entrez public APIs.
-* 
 
 Questions:
 
-What kind of application will be served ? Web, mobile or desktop application ?
-What is purpose of tagging articles with Wikidata object. In later steps, calculate distance between articles and creating article clusters ? 
-Which user will be informed about activities? 
-Which activities will be notified to user? (tag follower users etc.)
-How many Wikidata object would be associated to a single scientific article ? 
-Does user could delete a semantic tag added by other user ? 
-Does user could delete a semantic tag added by himself ? 
+* What kind of application will be served ? Web, mobile or desktop application ?
+* What is purpose of tagging articles with Wikidata object. In later steps, calculate distance between articles and creating article clusters ? 
+* Which user will be informed about activities? 
+* Which activities will be notified to user? (tag follower users etc.)
+* How many Wikidata object would be associated to a single scientific article ? 
+* Does user could delete a semantic tag added by other user ? 
+* Does user could delete a semantic tag added by himself ?
+* Will be there any admin user and some permission differences between user ?  

@@ -21,7 +21,7 @@ The Entrez E-utilities provide the public APIs to access all Entrez databases in
 * The application should perform filtering activity for multi word tag searchs. (left amygdala example)
 * The application should fetch title, abstract, authors and keywords of articles with using Entrez public APIs.
 
-Questions:
+###Questions:
 
 * What kind of application will be served ? Web, mobile or desktop application ?
 * What is purpose of tagging articles with Wikidata object. In later steps, calculate distance between articles and creating article clusters ? 

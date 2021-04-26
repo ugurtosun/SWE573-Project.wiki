@@ -2,6 +2,7 @@ Welcome to the SWE573-Project wiki! This page is a living documentation for SWE5
 
 * Project Documentation
   * [Project Description & Requirements](https://github.com/ugurtosun/SWE573-Project/wiki/Project-Documentation-&-Requirements-Elicitation)
+  * [User Scenarios](https://github.com/ugurtosun/SWE573-Project/wiki/User-Scenarios)
 * Research Notes
   * [Git Research Notes](https://github.com/ugurtosun/SWE573-Project/wiki/Git-Research-Notes)
   * [Wikidata Research Notes](https://github.com/ugurtosun/SWE573-Project/wiki/Wikidata-Research-Notes)

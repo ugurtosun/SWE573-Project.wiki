@@ -1,5 +1,3 @@
-# Search Articles (Simple search)
-
 ### User visits the main page of the application
 
 ![Search Articles Main Page](https://github.com/ugurtosun/SWE573-Project/blob/main/images/search_articles_main_page.png)

@@ -1,12 +1,11 @@
 # Scenario 1: Search Articles
 
-### User: Any user (normal or admin privileges)
+### User: Any user (logged or not)
 
 ### Role: Bob is a medical researcher who mainly focusing on mental diseases.
 
 ### Pre-conditions: 
 
-* Bob should be logged in with valid username and password pair. 
 * Home page should be loaded.
 
 ### Scenario:

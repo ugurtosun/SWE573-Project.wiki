@@ -40,7 +40,7 @@
 
 * When Alice clicks the "tag article" button, the tagging pop-up is shown.
 * She could select a already defined tags or create a new tag.
-* She creates a new tag buttonç
+* She creates a new tag button
 * In the tagging screen, she enters tag name, description of tag (optional), and a Wikidata object URL (optional).
 * After entering desired areas, she clicks save tagging button.
 

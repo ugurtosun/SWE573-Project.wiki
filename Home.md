@@ -3,6 +3,8 @@ Welcome to the SWE573-Project wiki! This page is a living documentation for SWE5
 * Project Documentation
   * [Project Description & Requirements](https://github.com/ugurtosun/SWE573-Project/wiki/Project-Documentation-&-Requirements-Elicitation)
   * [User Scenarios](https://github.com/ugurtosun/SWE573-Project/wiki/User-Scenarios)
+    * Mock-ups
+      * [Mock-up-#1 - Search-Articles-(Simple-search)](https://github.com/ugurtosun/SWE573-Project/wiki/Mock-up-%231---Search-Articles-(Simple-search))
 * Research Notes
   * [Git Research Notes](https://github.com/ugurtosun/SWE573-Project/wiki/Git-Research-Notes)
   * [Wikidata Research Notes](https://github.com/ugurtosun/SWE573-Project/wiki/Wikidata-Research-Notes)

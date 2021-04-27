@@ -13,3 +13,4 @@ Welcome to the SWE573-Project wiki! This page is a living documentation for SWE5
 * Effort Reports
   * [Week-1 Effort Report](https://github.com/ugurtosun/SWE573-Project/wiki/Week1-Efforts)
   * [Week-2 Effort Report](https://github.com/ugurtosun/SWE573-Project/wiki/Week2-Efforts)
+  * [Week-3 Effort Report](https://github.com/ugurtosun/SWE573-Project/wiki/Week3-Efforts)

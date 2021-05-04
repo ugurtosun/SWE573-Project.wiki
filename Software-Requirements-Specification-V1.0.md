@@ -11,20 +11,29 @@ The Entrez E-utilities provide the public APIs to access all Entrez databases in
 ### 1. Search
 
 ```
-
 1.1 User shall be able to search scientific articles*.
-1.1.1. User shall be able to make simple search with using single or multi keywords*.
-1.1.2. User shall view the title of the articles in result list.
-1.1.3. User shall view the abstract of the articles in result list.
-1.1.4. User shall view the authors of the articles in result list.
-1.1.5. User shall view the tags of the articles in result list.
-1.1.5.1 User shall view the semantic tags tagged to article.
-1.1.5.2 User shall be redirected to Wikidata page* of semantic tag* when he/she clicks the semantic tag.
 
-1.1.6 User shall be able to make advanced search*
-1.1.6.1 User shall be able to part* of article which will include keywords.
-1.1.6.2 User shall be able to list articles within spesific date-time range. 
-1.1.6.3 User shall be able to make multi keywords search with separated* or combined* options. 
+  1.1.1. User shall be able to make simple search with using single or multi keywords*.
+
+  1.1.2. User shall view the title of the articles in result list.
+
+  1.1.3. User shall view the abstract of the articles in result list.
+
+  1.1.4. User shall view the authors of the articles in result list.
+
+  1.1.5. User shall view the tags of the articles in result list.
+
+    1.1.5.1 User shall view the semantic tags tagged to article.
+
+    1.1.5.2 User shall be redirected to Wikidata page* of semantic tag* when he/she clicks the semantic tag.
+
+  1.1.6 User shall be able to make advanced search*
+
+    1.1.6.1 User shall be able to part* of article which will include keywords.
+
+    1.1.6.2 User shall be able to list articles within spesific date-time range. 
+
+    1.1.6.3 User shall be able to make multi keywords search with separated* or combined* options. 
 
 ```
 
@@ -32,17 +41,43 @@ The Entrez E-utilities provide the public APIs to access all Entrez databases in
 
 ```
 2.1 Articles shall be retrieved from Pubmed medical scientific documents repository
+
 2.2 Articles shall have a title, abstract, publish information, authors and tags parts.
+
 2.3 User shall be able to visit article detailed homepage.
+
 2.4 Logged user shall be able to tag article.
-2.4.1 User shall be able to tag article with custom tag or semantic tag
-2.4.2 User shall be able to use already defined tags for tagging article
-2.4.3 User shall be able to create new tag
-2.4.4 Tag shall has a tag name. 
-2.4.5 Tag shall has a tag description optionally.
-2.4.6 Tag shall has a link with a Wikidata object optionally
-2.5 User shall be able to visit Wikidata object page with using Wikidata tag
+
+  2.4.1 User shall be able to tag article with custom tag or semantic tag
+
+  2.4.2 User shall be able to use already defined tags for tagging article
+
+  2.4.3 User shall be able to create new tag
+
+  2.4.4 Tag shall has a tag name. 
+
+  2.4.5 Tag shall has a tag description optionally.
+
+  2.4.6 Tag shall has a link with a Wikidata object optionally
+
+2.5 An article shall be able to be tagged with multiple tags 
+
+2.6 User shall be able to visit Wikidata object page with using Wikidata tag
 ```
 
+### 3. Activity
 
+```
+3.1 User should be able to follow specific articles
+
+3.2 User should be able to follow specific authors
+
+3.3 User should be able to follow specific tags
+
+3.4 User should be able to get notification about changes on following article
+
+3.5 User should be able to get notification about new publicitions and activities of following authors
+
+3.6 User should be able to get notification about new publicitions and activities of following tags
+```
 

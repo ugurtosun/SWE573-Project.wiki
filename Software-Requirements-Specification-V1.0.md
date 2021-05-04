@@ -30,12 +30,19 @@ The Entrez E-utilities provide the public APIs to access all Entrez databases in
 
 ### 2. Articles
 
-
+```
 2.1 Articles shall be retrieved from Pubmed medical scientific documents repository
 2.2 Articles shall have a title, abstract, publish information, authors and tags parts.
 2.3 User shall be able to visit article detailed homepage.
 2.4 Logged user shall be able to tag article.
-
+2.4.1 User shall be able to tag article with custom tag or semantic tag
+2.4.2 User shall be able to use already defined tags for tagging article
+2.4.3 User shall be able to create new tag
+2.4.4 Tag shall has a tag name. 
+2.4.5 Tag shall has a tag description optionally.
+2.4.6 Tag shall has a link with a Wikidata object optionally
+2.5 User shall be able to visit Wikidata object page with using Wikidata tag
+```
 
 
 

@@ -81,3 +81,29 @@ The Entrez E-utilities provide the public APIs to access all Entrez databases in
 3.6 User should be able to get notification about new publicitions and activities of following tags
 ```
 
+### 4. Other Functional Requirements
+
+```
+4.1 Admin user shall be able to ban a normal user
+
+4.2 Admin user shall be edit and delete a tag created or tagged by other users
+
+4.3 User shall be able to sign up to system with email address
+ 
+```
+
+### 5. Nonfunctional Requirements
+
+```
+5.1 Application shall be a web application
+
+5.2 Admin users shall be exist in the system
+
+5.3 Articles should be fetched from Pubmed medical scientific article database
+
+  5.3.1 Articles should be fetched with using The Entrez E-utilities API
+
+5.4 Each search activity should not pass 5 seconds.
+
+5.5 The application shall be in English.
+```

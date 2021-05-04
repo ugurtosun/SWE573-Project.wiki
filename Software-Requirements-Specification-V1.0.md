@@ -1,0 +1,41 @@
+## Project Description: 
+
+Scientific document search is an activity that may be struggled because of several problems. One of most common problem is that same concept or phenomenon could could be decribed in different ways of natural language. Each community or author might have their own terminology. Also, inrevelant result might be listed according to keywords. This application aims to provide an contrubition to scientific document search activity with semantic tags which are associated to Wikidata URLs, and return more useable and meaningful results to search queries.
+
+### Entrez Programming Utilities (E-utilities)
+
+The Entrez E-utilities provide the public APIs to access all Entrez databases including PubMed, PMC, Gene, Nuccore and Protein. In the scope of our project, we need to access and fetch several information from PubMed database. The Entrez E-utilities API is very approriate tool to useage for our purpose. 
+
+## Functional Requirements
+
+### 1. Search
+
+```
+
+1.1 User shall be able to search scientific articles*.
+1.1.1. User shall be able to make simple search with using single or multi keywords*.
+1.1.2. User shall view the title of the articles in result list.
+1.1.3. User shall view the abstract of the articles in result list.
+1.1.4. User shall view the authors of the articles in result list.
+1.1.5. User shall view the tags of the articles in result list.
+1.1.5.1 User shall view the semantic tags tagged to article.
+1.1.5.2 User shall be redirected to Wikidata page* of semantic tag* when he/she clicks the semantic tag.
+
+1.1.6 User shall be able to make advanced search*
+1.1.6.1 User shall be able to part* of article which will include keywords.
+1.1.6.2 User shall be able to list articles within spesific date-time range. 
+1.1.6.3 User shall be able to make multi keywords search with separated* or combined* options. 
+
+```
+
+### 2. Articles
+
+
+2.1 Articles shall be retrieved from Pubmed medical scientific documents repository
+2.2 Articles shall have a title, abstract, publish information, authors and tags parts.
+2.3 User shall be able to visit article detailed homepage.
+2.4 Logged user shall be able to tag article.
+
+
+
+

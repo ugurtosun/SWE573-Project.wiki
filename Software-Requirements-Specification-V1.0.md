@@ -6,6 +6,25 @@ Scientific document search is an activity that may be struggled because of sever
 
 The Entrez E-utilities provide the public APIs to access all Entrez databases including PubMed, PMC, Gene, Nuccore and Protein. In the scope of our project, we need to access and fetch several information from PubMed database. The Entrez E-utilities API is very approriate tool to useage for our purpose. 
 
+## Glossary
+
+**Activity:** An activity describes user's actions such as searching, tagging, following etc.
+
+**User:** The user is a part of system as a end-user. A user could perform several activities defined in requirements part of document.
+
+**Admin:** The super user having more permissions than normal user. For example even normal user could not edit and delete other users' tags, admin users would have edit or delete others' tags.  
+
+**Article:** A literature belonging a focused area of medicine which will be searched and retrieved from Pubmed.
+
+**Multi keywords:** Multi keywords term is used to describe a search query having more than one keyword. It has separated and combined version. 
+
+**Separated multi keywords:** Separated keywords is used to describe a search query have more than one words, in case of searching activity these words will searching separately in target text. For example "cancer disease" with separated option will search each keyword individually in target text.   
+
+**Combined multi keywords:** Combined keywords is used to describe a search query with multiple keywords. In searching activity these keywords are searching in combined way. For example in "brain tumor" query, the results should not include "brain" and "tumor" words individually, it should be appear as "brain tumor" results.  
+
+**Wikidata object:** Wikidata is a free and open knowledge base that can be read and edited by both humans and machines. Wikidata provides an structured objects as a graph. For example a Wikidata page of "brain" as a organ could be visited with link (https://www.wikidata.org/wiki/Q1073)
+
+
 ## Functional Requirements
 
 ### 1. Search
@@ -29,9 +48,9 @@ The Entrez E-utilities provide the public APIs to access all Entrez databases in
 
   1.1.6 User shall be able to make advanced search*
 
-    1.1.6.1 User shall be able to part* of article which will include keywords.
+    1.1.6.1 User shall be able to part of article which will include keywords.
 
-    1.1.6.2 User shall be able to list articles within spesific date-time range. 
+    1.1.6.2 User shall be able to list articles within specific date-time range. 
 
     1.1.6.3 User shall be able to make multi keywords search with separated* or combined* options. 
 
@@ -76,9 +95,9 @@ The Entrez E-utilities provide the public APIs to access all Entrez databases in
 
 3.4 User should be able to get notification about changes on following article
 
-3.5 User should be able to get notification about new publicitions and activities of following authors
+3.5 User should be able to get notification about new publications and activities of following authors
 
-3.6 User should be able to get notification about new publicitions and activities of following tags
+3.6 User should be able to get notification about new publications and activities of following tags
 ```
 
 ### 4. Other Functional Requirements

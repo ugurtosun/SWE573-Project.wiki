@@ -1,3 +1,5 @@
+**March 23 - 30th**
+
 | Task | Related Issue | Type of Work | Duration (min) |
 | --- | :-- | --: | :-: |
 | Setup Github repository and editing issue labels | 1 | Configuration | 60 |

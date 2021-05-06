@@ -1,3 +1,5 @@
+**March 30 - April 6th**
+
 | Task | Related Issue | Type of Work | Duration (min) |
 | --- | :-- | --: | :-: |
 | Read & Understand Project Definition | 2 | Research | 30 |

@@ -8,7 +8,7 @@ Welcome to the SWE573-Project wiki! This page is a living documentation for SWE5
     * [Mockup:2 Tag-Articles](https://github.com/ugurtosun/SWE573-Project/wiki/Mockup:2-Tag-Article)
     * [Mockup:3 Advanced Search](https://github.com/ugurtosun/SWE573-Project/wiki/Mockup:3-Advanced-Search)
   * [Use Case Diagrams](https://github.com/ugurtosun/SWE573-Project/wiki/Use-Case-Diagram)
-  * [UML Class Diagrams](https://github.com/ugurtosun/SWE573-Project/blob/main/images/UML%20class%20diagram.png)
+  * [UML Class Diagram](https://github.com/ugurtosun/SWE573-Project/wiki/UML-Class-Diagram)
   * Software Requirements Specification
     * [SRS v1.0](https://github.com/ugurtosun/SWE573-Project/wiki/Software-Requirements-Specification-V1.0)
 * Research Notes

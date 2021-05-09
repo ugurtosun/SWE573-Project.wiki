@@ -1,0 +1,1 @@
+![Use Case Diagram](https://github.com/ugurtosun/SWE573-Project/blob/main/images/UML%20class%20diagram.png)
